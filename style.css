@@ -1,9 +1,20 @@
+/*
+MIS 310 Project
+Author: Tristan Bradsher
+*/
+
+/*
+Box Model setup
+border-box makes width include padding and border, so that the width of an element is the width you set it to be.
+*/
 * {
     box-sizing: border-box;
 }
 
 
-
+/*
+Page base (element selectors)
+*/
 body {
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
@@ -13,7 +24,9 @@ body {
     line-height: 1.6;
     font-size: 1rem;
 }
-
+/*
+Group selector: one rule applies to all three heading levels
+*/
 h1, h2, h3 {
     font-family: Georgia, 'Times New Roman', Times, serif;
     color: #1a1a1a;
@@ -34,7 +47,12 @@ p {
     margin: 0 0 16px;
 }
 
-
+/*
+Page Container (class selector + box model)
+padding - space inside the box, between the content and the border
+border - the edge of the box, can be styled with color, width, and style
+max-width - the maximum width of the box, can be used to limit the width of the content
+*/
 .card {
     background-color: #ffffff;
     border-radius: 8px;
@@ -42,7 +60,9 @@ p {
     margin: 24px auto;
     max-width: 750px;
 }
-
+/*
+Byline and Caption (class selectors)
+*/
 .byline {
     font-style: italic;
     color: #555555;
@@ -53,6 +73,11 @@ p {
     color: #555555;
 }
 
+/*
+Navigation (descendant selector)
+nav a - selects all anchor elements that are descendants of a nav element
+links elsewhere are not affected by these rules, only links in the nav element are affected
+*/
 nav {
     margin: 16px 0 24px;
     padding: 12px 0;
@@ -67,12 +92,22 @@ nav a {
     font-weight: bold;
     margin: 4px 24px 4px 0;
 }
-
+/*
+hover - mouse pointer is over the element
+focus - element has keyboard focus (e.g., tabbed to)
+styling of both keeps the nav usable without using a mouse.
+*/
 nav a:hover,
 nav a:focus {
     text-decoration: underline;
 }
 
+/*
+Media (element selectors)
+replaces the old width and height attributes on the img and video elements with CSS rules that are more flexible and responsive.
+max-width: 100% - the image or video will never be wider than its container, so it will shrink to fit smaller screens.
+height: auto - the height will adjust automatically to maintain the aspect ratio of the image or video.
+*/
 img,
 video {
     max-width: 100%;
@@ -82,6 +117,9 @@ video {
     border-radius: 6px;
 }
 
+/*
+Video (element selector)
+*/
 video {
     width: auto;
     max-height: 600px;
