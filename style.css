@@ -161,12 +161,67 @@ details li {
 }
 
 /*
+Homepage intro (Flexbox): text beside photo on wide screens, stacked on narrow screens
+*/
+.hero {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+/* flex: 1 gives the text and image equal width, but they will shrink to fit smaller screens */
+.hero-text,
+.hero-image {
+    flex: 1;
+    min-width: 0;
+}
+
+.hero-image {
+    margin: 0;
+}
+
+/*
+Page cards (Flexbox): one card per page in a row that wraps on its own
+flex: 1 1 180px - grow to fill space, wrap when narrower than 180px
+*/
+.page-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.page-card {
+    flex: 1 1 180px;
+    padding: 16px;
+    border: 1px solid #cccccc;
+    border-top: 4px solid #b03a2e;
+    border-radius: 6px;
+    color: inherit;            /* use normal text color, not link blue */
+    text-decoration: none;
+}
+
+.page-card:hover,
+.page-card:focus {
+    border-color: #b03a2e;
+}
+
+.page-card h3 {
+    margin: 0 0 8px;
+    color: #b03a2e;
+}
+
+.page-card p {
+    margin: 0;
+}
+
+/*
 Media Query (media rule)
-below 480px, the nav links will stack vertically instead of horizontally, and the gap between them will be smaller.
+below 500px, the nav links will stack vertically instead of horizontally, and the gap between them will be smaller.
 main axis turns vertical
 the card and page padding shrink so content gets more of the narrow screen, and the main heading gets smaller to fit
 */
-@media (max-width: 480px) {
+@media (max-width: 500px) {
     nav {
         flex-direction: column;
         gap: 8px;
@@ -183,5 +238,16 @@ the card and page padding shrink so content gets more of the narrow screen, and 
 
     h1 {
         font-size: 2rem;
+    }
+}
+
+/*
+Second breakpoint: the intro text gets too narrow to read below about 650px,
+so the text and photo stack before the nav needs to change
+*/
+@media (max-width: 650px) {
+    .hero {
+        flex-direction: column;
+        align-items: stretch;
     }
 }
