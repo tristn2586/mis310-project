@@ -74,10 +74,13 @@ Byline and Caption (class selectors)
 
 /*
 Navigation (descendant selector)
-nav a - selects all anchor elements that are descendants of a nav element
-links elsewhere are not affected by these rules, only links in the nav element are affected
+nav is a flex container: its links are flex items laid out in a row,
+gap spaces them out, and flex-wrap lets them move to a new line if needed
 */
 nav {
+    display:flex;
+    flex-wrap: wrap;
+    gap: 8px 24px;
     margin: 16px 0 24px;
     padding: 12px 0;
     border-top: 3px solid #b03a2e;
@@ -85,12 +88,11 @@ nav {
 }
 
 nav a {
-    display: inline-block;
     text-decoration: none;
     color: #b03a2e;
     font-weight: bold;
-    margin: 4px 24px 4px 0;
 }
+
 /*
 hover - mouse pointer is over the element
 focus - element has keyboard focus (e.g., tabbed to)
@@ -156,4 +158,30 @@ details[open] summary {
 /* space between etiquette rules so they don't run together */
 details li {
     margin-bottom: 8px;
+}
+
+/*
+Media Query (media rule)
+below 480px, the nav links will stack vertically instead of horizontally, and the gap between them will be smaller.
+main axis turns vertical
+the card and page padding shrink so content gets more of the narrow screen, and the main heading gets smaller to fit
+*/
+@media (max-width: 480px) {
+    nav {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    body {
+        padding: 0 8px;
+    }
+
+    .card {
+        padding: 20px 16px;
+        margin: 12px auto;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
 }
