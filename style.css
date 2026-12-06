@@ -101,6 +101,11 @@ nav a:focus {
     text-decoration: underline;
 }
 
+/* attribute selector: highlights the nav link for the page you're on */
+nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
 /*
 Media (element selectors)
 replaces the old width and height attributes on the img and video elements with CSS rules that are more flexible and responsive.
