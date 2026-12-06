@@ -50,7 +50,6 @@ p {
 /*
 Page Container (class selector + box model)
 padding - space inside the box, between the content and the border
-border - the edge of the box, can be styled with color, width, and style
 max-width - the maximum width of the box, can be used to limit the width of the content
 */
 .card {
