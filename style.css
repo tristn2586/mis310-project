@@ -318,6 +318,15 @@ button:focus {
     color: #b03a2e;
 }
 
+/* site footer: small text separated from the content */
+footer {
+    margin-top: 32px;
+    padding-top: 12px;
+    border-top: 1px solid #cccccc;
+    font-size: 0.9rem;
+    color: #555555;
+}
+
 /*
 Media Query (media rule)
 at 500px and below, the nav links will stack vertically instead of horizontally, and the gap between them will be smaller.
