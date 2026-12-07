@@ -181,15 +181,16 @@ Homepage intro (Flexbox): text beside photo on wide screens, stacked on narrow s
 }
 
 /*
-Page cards and lift groups (Flexbox): cards in a row that wraps on its own
-flex: 1 1 180px - grow to fill space, wrap when narrower than 180px
-grouped selectors let both card types share one set of rules
+Card rows (Grid): page cards, lift groups, and habit cards line up in columns as they wrap onto new rows
+repeat(auto-fit, minmax(180px, 1fr)) - fit as many columns as possible, each at least 180px wide
+switched from Flexbox because the last card stretched to full width when it wrapped
+grouped selectors let all three card types share one set of rules
 */
 .page-cards,
 .lift-groups,
 .habit-cards {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
     gap: 16px;
     margin-top: 24px;
 }
@@ -197,7 +198,6 @@ grouped selectors let both card types share one set of rules
 .page-card,
 .lift-group,
 .habit-card {
-    flex: 1 1 180px;
     padding: 16px;
     border: 1px solid #cccccc;
     border-top: 4px solid #b03a2e;
