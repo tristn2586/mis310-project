@@ -305,10 +305,17 @@ button:hover {
     background-color: #8e2f25;
 }
 
-/* visible focus ring so keyboard users can see where they are */
+/*
+consistent focus ring on every interactive element so keyboard users
+always see where they are (links, FAQ questions, form controls, buttons)
+*/
+a:focus,
+summary:focus,
 input:focus,
+select:focus,
+textarea:focus,
 button:focus {
-    outline: 3px solid #e8a39b;
+    outline: 3px solid #b03a2e;
     outline-offset: 2px;
 }
 
@@ -331,12 +338,6 @@ each control takes the full width so the form reads top to bottom
     font-family: inherit;
     border: 1px solid #cccccc;
     border-radius: 6px;
-}
-
-.question-form select:focus,
-.question-form textarea:focus {
-    outline: 3px solid #e8a39b;
-    outline-offset: 2px;
 }
 
 /* site footer: small text separated from the content */
