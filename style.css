@@ -181,38 +181,49 @@ Homepage intro (Flexbox): text beside photo on wide screens, stacked on narrow s
 }
 
 /*
-Page cards (Flexbox): one card per page in a row that wraps on its own
+Page cards and lift groups (Flexbox): cards in a row that wraps on its own
 flex: 1 1 180px - grow to fill space, wrap when narrower than 180px
+grouped selectors let both card types share one set of rules
 */
-.page-cards {
+.page-cards,
+.lift-groups {
     display: flex;
     flex-wrap: wrap;
     gap: 16px;
     margin-top: 24px;
 }
 
-.page-card {
+.page-card,
+.lift-group {
     flex: 1 1 180px;
     padding: 16px;
     border: 1px solid #cccccc;
     border-top: 4px solid #b03a2e;
     border-radius: 6px;
-    color: inherit;            /* use normal text color, not link blue */
+    color: inherit;
     text-decoration: none;
 }
 
+/* hover only on page cards: they're links, lift groups are not */
 .page-card:hover,
 .page-card:focus {
     border-color: #b03a2e;
 }
 
-.page-card h3 {
+.page-card h3,
+.lift-group h3 {
     margin: 0 0 8px;
     color: #b03a2e;
 }
 
 .page-card p {
     margin: 0;
+}
+
+/* tighter list spacing inside the lift cards */
+.lift-group ul {
+    margin: 0;
+    padding-left: 20px;
 }
 
 /*
