@@ -237,10 +237,41 @@ p a {
 }
 
 /*
+Sample week table (HTML table for tabular data, not layout)
+border-collapse merges the cell borders into single lines
+*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0 24px;
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+th,
+td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #cccccc;
+    text-align: left;
+    vertical-align: top;
+}
+
+/* column headers use the site's red */
+thead th {
+    background-color: #b03a2e;
+    color: #ffffff;
+}
+
+/*
 Media Query (media rule)
-below 500px, the nav links will stack vertically instead of horizontally, and the gap between them will be smaller.
+at 500px and below, the nav links will stack vertically instead of horizontally, and the gap between them will be smaller.
 main axis turns vertical
 the card and page padding shrink so content gets more of the narrow screen, and the main heading gets smaller to fit
+table cells get tighter padding so the sample week fits on small phones
 */
 @media (max-width: 500px) {
     nav {
@@ -259,6 +290,11 @@ the card and page padding shrink so content gets more of the narrow screen, and 
 
     h1 {
         font-size: 2rem;
+    }
+
+    th,
+    td {
+        padding: 6px 8px;
     }
 }
 
