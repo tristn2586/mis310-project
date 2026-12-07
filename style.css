@@ -318,6 +318,27 @@ button:focus {
     color: #b03a2e;
 }
 
+/*
+Ask a question form (FAQ page)
+each control takes the full width so the form reads top to bottom
+*/
+.question-form input,
+.question-form select,
+.question-form textarea {
+    width: 100%;
+    padding: 8px 12px;
+    font-size: 1rem;
+    font-family: inherit;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+.question-form select:focus,
+.question-form textarea:focus {
+    outline: 3px solid #e8a39b;
+    outline-offset: 2px;
+}
+
 /* site footer: small text separated from the content */
 footer {
     margin-top: 32px;

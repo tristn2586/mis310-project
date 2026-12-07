@@ -60,6 +60,32 @@
                     <li><strong>Put everything back.</strong> Return tools, weights and equipment to where you found them, or wherever is most convenient for the next person. Rerack all your weights, even a single plate. What seems easy to you might not be easy for someone else.</li>
                 </ul>
             </details>
+
+            <section>
+                <h2>Ask a question</h2>
+                <p>Don't see your question here? Send it in and it may be added to this page.</p>
+
+                <form class="question-form" method="post" action="https://miswebapps.uncw.edu/mis310/form-submit.aspx">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+
+                    <label for="topic">Topic</label>
+                    <select id="topic" name="topic">
+                        <option value="strength">Strength training</option>
+                        <option value="cardio-habits">Cardio and habits</option>
+                        <option value="nutrition">Nutrition</option>
+                        <option value="other">Other</option>
+                    </select>
+
+                    <label for="question">Your question</label>
+                    <textarea id="question" name="question" rows="4" required></textarea>
+
+                    <button type="submit">Send question</button>
+                </form>
+            </section>
         </main>
 
         <footer>
