@@ -136,6 +136,19 @@
             <p>Aim for 4–5 solid meals a day if you can. Stick to fresh, simple foods that are high in protein and carbs, like chicken, rice, broccoli, beef, turkey, steak, and pasta. For protein, aim for roughly 0.7–1 gram per pound of body weight each day.</p>
             <p>If you track calories, eat a little above your maintenance (the amount that keeps your weight the same). A few hundred extra calories a day is plenty to start. If you're a teen and still growing, don't stress about tracking. Just make sure you're eating enough and getting protein at every meal.</p>
         </section>
+        <section>
+            <h2>Protein calculator</h2>
+            <p>Enter your body weight to see a daily protein range based on 0.7–1 gram per pound.</p>
+
+            <form id="protein-form">
+                <label for="weight">Body weight (pounds)</label>
+                <input type="number" id="weight" name="weight" min="50" max="500" required>
+                <button type="submit">Calculate</button>
+            </form>
+
+            <p id="protein-result" class="result" aria-live="polite"></p>
+        </section>
+        
     </div>
 </body>
 </html>

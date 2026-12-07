@@ -267,6 +267,58 @@ thead th {
 }
 
 /*
+Protein calculator form (Flexbox)
+the label takes a full row, then the input and button sit side by side
+*/
+form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+}
+
+label {
+    flex-basis: 100%;
+    font-weight: bold;
+}
+
+input {
+    width: 10rem;
+    padding: 8px 12px;
+    font-size: 1rem;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+}
+
+button {
+    padding: 8px 16px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #b03a2e;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #8e2f25;
+}
+
+/* visible focus ring so keyboard users can see where they are */
+input:focus,
+button:focus {
+    outline: 3px solid #e8a39b;
+    outline-offset: 2px;
+}
+
+.result {
+    margin-top: 12px;
+    font-weight: bold;
+    color: #b03a2e;
+}
+
+/*
 Media Query (media rule)
 at 500px and below, the nav links will stack vertically instead of horizontally, and the gap between them will be smaller.
 main axis turns vertical
